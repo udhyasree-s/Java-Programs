@@ -5,7 +5,7 @@ Welcome to my Java Programming Repository!
 This repository contains my Java practice programs
 and concepts learned during my Computer Science Engineering journey.
 
-## Topics Covered
+## Topics to Explore
 - Basic Java Programs
 - OOP Concepts
 - Classes and Objects
